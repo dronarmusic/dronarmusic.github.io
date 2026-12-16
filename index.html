@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090b">
+<title>DRONAR — Musician & Composer</title>
+<meta name="description" content="Official portfolio of DRONAR. Independent musician, music producer and composer.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  background:#09090b;
+  color:#f3f0ed;
+  font-family:'DM Sans',sans-serif;
+  font-weight:300;
+}
+a { color:inherit; text-decoration:none; }
+
+nav {
+  position:absolute;
+  top:0; left:0;
+  width:100%;
+  padding:30px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:10;
+}
+.logo {
+  font-size:21px;
+  letter-spacing:5px;
+  font-weight:500;
+}
+.nav-links {
+  display:flex;
+  gap:32px;
+  font-size:12px;
+  letter-spacing:1px;
+  color:#c5c0c5;
+}
+.nav-links a:hover { color:white; }
+
+.hero {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(104,75,124,.35),transparent 50%),
+    linear-gradient(180deg,#17111e 0%,#252033 45%,#0c0b12 100%);
+}
+.hero::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 70%);
+}
+.hero-content { position:relative; z-index:1; padding:20px; }
+.eyebrow {
+  font-size:10px;
+  letter-spacing:5px;
+  color:#c4a9c9;
+  margin-bottom:28px;
+}
+.hero h1 {
+  font-size:clamp(65px,13vw,150px);
+  font-weight:400;
+  letter-spacing:12px;
+  line-height:1;
+}
+.hero p {
+  margin-top:28px;
+  font-size:12px;
+  letter-spacing:4px;
+  color:#c4bdc8;
+}
+.scroll {
+  position:absolute;
+  bottom:35px;
+  font-size:10px;
+  letter-spacing:3px;
+  color:#aaa1ad;
+  z-index:2;
+}
+section { padding:110px 12%; }
+.section-label {
+  font-size:10px;
+  letter-spacing:4px;
+  color:#b69abd;
+  margin-bottom:25px;
+}
+h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(34px,5vw,58px);
+  font-weight:400;
+  margin-bottom:25px;
+}
+.about {
+  max-width:750px;
+  color:#aaa5ad;
+  line-height:2;
+  font-size:15px;
+}
+.music { background:#101014; }
+.music-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+  margin-top:45px;
+}
+.music-card {
+  min-height:210px;
+  padding:30px;
+  background:linear-gradient(135deg,#25202c,#111116);
+  border:1px solid #29252e;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  transition:.3s;
+}
+.music-card:hover {
+  border-color:#9879a5;
+  transform:translateY(-4px);
+}
+.music-card small {
+  color:#b69abd;
+  letter-spacing:3px;
+  font-size:9px;
+  margin-bottom:12px;
+}
+.music-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+  font-weight:400;
+}
+.music-card p {
+  margin-top:9px;
+  font-size:12px;
+  color:#aaa5ad;
+}
+.projects {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+}
+.project-text {
+  color:#aaa5ad;
+  line-height:2;
+  font-size:14px;
+}
+.red {
+  background:#141116;
+  text-align:center;
+}
+.red h2 {
+  font-family:'DM Sans',sans-serif;
+  font-size:52px;
+  letter-spacing:12px;
+}
+.red p {
+  color:#aaa5ad;
+  line-height:2;
+  max-width:520px;
+  margin:0 auto 30px;
+}
+.contact { text-align:center; }
+.contact p {
+  color:#aaa5ad;
+  line-height:2;
+  margin-bottom:25px;
+}
+.contact a, .red a {
+  display:inline-block;
+  border:1px solid #74627d;
+  padding:14px 28px;
+  font-size:11px;
+  letter-spacing:2px;
+  transition:.3s;
+}
+.contact a:hover, .red a:hover {
+  background:#74627d;
+}
+footer {
+  border-top:1px solid #242128;
+  padding:30px 7%;
+  display:flex;
+  justify-content:space-between;
+  color:#77717b;
+  font-size:10px;
+  letter-spacing:2px;
+}
+@media(max-width:650px) {
+  nav { padding:25px 6%; }
+  .nav-links { gap:13px; font-size:9px; }
+  .logo { font-size:17px; letter-spacing:3px; }
+  .hero h1 { letter-spacing:6px; }
+  section { padding:80px 8%; }
+  .music-grid,.projects { grid-template-columns:1fr; }
+  .red h2 { font-size:38px; }
+  footer { flex-direction:column; gap:12px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#" class="logo">DRONAR</a>
+  <div class="nav-links">
+    <a href="#about">ABOUT</a>
+    <a href="#music">MUSIC</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">INDEPENDENT MUSICIAN · COMPOSER</div>
+    <h1>DRONAR</h1>
+    <p>MUSIC · SOUND · STORIES</p>
+  </div>
+  <div class="scroll">SCROLL TO EXPLORE ↓</div>
+</header>
+
+<section id="about">
+  <div class="section-label">01 / ABOUT</div>
+  <h2>Music has always been<br>part of the journey.</h2>
+  <p class="about">
+    I'm DRONAR, an independent musician, music producer and composer.
+    I create original music and explore the connection between sound,
+    emotion and storytelling. This is a space for my music, creative
+    projects and everything that happens along the way.
+  </p>
+</section>
+
+<section class="music" id="music">
+  <div class="section-label">02 / MUSIC</div>
+  <h2>Original music.</h2>
+  <p class="about">A collection of original works, musical ideas and releases.</p>
+
+  <div class="music-grid">
+    <a class="music-card" href="#contact">
+      <small>CHRISTMAS SINGLE · 2026</small>
+      <h3>WINTER NIGHT</h3>
+      <p>December 21, 2026</p>
+    </a>
+    <a class="music-card" href="#contact">
+      <small>ORIGINAL MUSIC</small>
+      <h3>HOME</h3>
+      <p>An independent musical journey.</p>
+    </a>
+    <a class="music-card" href="#contact">
+      <small>ORIGINAL MUSIC</small>
+      <h3>PLAY</h3>
+      <p>Music and expression.</p>
+    </a>
+    <a class="music-card" href="#contact">
+      <small>LISTEN & EXPLORE</small>
+      <h3>MORE SOON</h3>
+      <p>More stories are on the way.</p>
+    </a>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-label">03 / CREATIVE WORK</div>
+  <div class="projects">
+    <div>
+      <h2>Beyond the music.</h2>
+    </div>
+    <div class="project-text">
+      From original compositions to sound design and collaborations,
+      I enjoy exploring different creative directions.
+      Each project is an opportunity to discover something new
+      through sound and storytelling.
+    </div>
+  </div>
+</section>
+
+<section class="red">
+  <div class="section-label">04 / MUSIC PRODUCTION</div>
+  <h2>RED</h2>
+  <p>
+    A music production label and creative space focused on
+    music production, film scores and sound design.
+  </p>
+  <a href="mailto:hello@dronarmusic.com">PRODUCTION ENQUIRIES</a>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-label">05 / GET IN TOUCH</div>
+  <h2>Let's connect.</h2>
+  <p>For collaborations, projects and professional enquiries.</p>
+  <a href="https://www.instagram.com/dronar__/" target="_blank">INSTAGRAM</a>
+  <a href="https://linktr.ee/Dronar" target="_blank">LINKS & MUSIC</a>
+</section>
+
+<footer>
+  <span>© 2026 DRONAR</span>
+  <span>INDEPENDENTLY CREATED.</span>
+</footer>
+
+</body>
+</html>
